@@ -92,6 +92,9 @@ Transactions require a quantum-resistant signature for authentication.
 
 
 If a traditional quantum-vulnerable hash is used, the transaction fails.
+# Output:
+<img width="1408" height="711" alt="image" src="https://github.com/user-attachments/assets/d7ae096f-396a-4d49-bf4b-3625dcc8f478" />
+
 
 
 # RESULT : 
